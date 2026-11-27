@@ -1,0 +1,90 @@
+/* Design tokens — zie DESIGN.md voor de rol van elke waarde. Pagina's gebruiken alleen deze namen. */
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: light dark;
+
+  /* Neutraal */
+  --color-bg: #FAFAF8;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F2EF;
+  --color-border: #DCDED9;
+  --color-border-strong: #858B86;
+  --color-text: #1B1F1D;
+  --color-text-muted: #545A56;
+  --color-text-subtle: #666C67;
+
+  /* Primair: acties en links */
+  --color-primary: #0E5566;
+  --color-primary-hover: #0A4351;
+  --color-primary-soft: #E3EFF1;
+  --color-on-primary: #FFFFFF;
+  --color-focus: #0E5566;
+
+  /* Accent: highlights, max één per scherm */
+  --color-accent: #F2B544;
+  --color-on-accent: #1B1F1D;
+  --color-accent-text: #8A5A00;
+
+  /* Status */
+  --color-success: #1E7A46;
+  --color-success-soft: #E4F3EA;
+  --color-warning: #8A5A00;
+  --color-warning-soft: #FBF0D9;
+  --color-error: #B42318;
+  --color-error-soft: #FBE7E5;
+
+  /* Typografie */
+  --font-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-xs: 0.8125rem;  --leading-xs: 1.25rem;   /* 13/20 labels, meta */
+  --text-sm: 0.9375rem;  --leading-sm: 1.5rem;    /* 15/24 UI, footer */
+  --text-base: 1.0625rem; --leading-base: 1.75rem; /* 17/28 lopende tekst */
+  --text-lg: 1.25rem;    --leading-lg: 1.875rem;  /* 20/30 intro */
+  --text-xl: 1.5rem;     --leading-xl: 2rem;      /* 24/32 h3 */
+  --text-2xl: 2rem;      --leading-2xl: 2.5rem;   /* 32/40 h2 */
+  --text-3xl: 2.75rem;   --leading-3xl: 3.25rem;  /* 44/52 h1 */
+  --weight-regular: 400; --weight-medium: 500; --weight-semibold: 600; --weight-bold: 700;
+  --measure: 68ch;
+
+  /* Spacing (4px-basis) */
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-6: 1.5rem;  --space-8: 2rem;   --space-12: 3rem;   --space-16: 4rem;
+  --space-24: 6rem;
+  --section-y: clamp(var(--space-16), 8vw, var(--space-24));
+  --container: 72rem;
+  --gutter: clamp(var(--space-4), 4vw, var(--space-8));
+
+  /* Vorm en diepte */
+  --radius-sm: 4px;  /* badges, inputs */
+  --radius-md: 8px;  /* knoppen, kaarten */
+  --radius-lg: 12px; /* grote panelen, afbeeldingen */
+  --radius-full: 999px;
+  --shadow-sm: 0 1px 2px rgb(27 31 29 / 0.06), 0 1px 1px rgb(27 31 29 / 0.04);
+  --shadow-md: 0 8px 24px -8px rgb(27 31 29 / 0.14);
+  --focus-ring: 0 0 0 3px var(--color-bg), 0 0 0 5px var(--color-focus);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #121614;
+    --color-surface: #1A1F1D;
+    --color-surface-muted: #232926;
+    --color-border: #333A36;
+    --color-border-strong: #5E6762;
+    --color-text: #E8EBE8;
+    --color-text-muted: #A9B0AB;
+    --color-text-subtle: #8C938E;
+    --color-primary: #5FB3C4;
+    --color-primary-hover: #7CC3D1;
+    --color-primary-soft: #13323A;
+    --color-on-primary: #0B1A1E;
+    --color-focus: #7CC3D1;
+    --color-accent-text: #E8B45A;
+    --color-success: #4CC38A;  --color-success-soft: #12291D;
+    --color-warning: #E8B45A;  --color-warning-soft: #2E2410;
+    --color-error: #F2827A;    --color-error-soft: #321614;
+    --shadow-sm: none;
+    --shadow-md: 0 8px 24px -8px rgb(0 0 0 / 0.5);
+  }
+}
